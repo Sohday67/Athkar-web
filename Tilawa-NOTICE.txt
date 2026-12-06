@@ -1,0 +1,27 @@
+# Notices
+
+This repository's code is MIT-licensed (`LICENSE`). The notices below cover the data, models and libraries `@tilawa/core` is built from or ships, plus the 0.x assets. The old Python harness `lab/` was removed from the tree; it is in the history at [`2a29b3b`](https://github.com/yazinsai/tilawa/tree/2a29b3b/lab).
+
+## `@tilawa/core` 1.x and 2.x
+
+The engine (`packages/tilawa-core/src/engine/`, `packages/tilawa-core/src/runtime/`) is copied from the research engine in this repository (`packages/core/`, `packages/sdk/`) at a pinned commit, unmodified apart from import paths, and released here under this repository's MIT licence. `packages/tilawa-core/src/engine/SOURCE.json` records the source commit and file hashes.
+
+### The v2 models (the default in 2.x)
+
+The v2 listener models (`tilawa-v2-full-c16-l128-int8`, `tilawa-v2-lite-c16-l128-int8`) are trained on the sources below, as listed in each model's manifest (`trainingSources` in `packages/tilawa-core/src/models-v2.json`). Their attribution terms apply to redistributions of the models. The weights are released under **CC BY 4.0** (see `docs/model-card.md`). Their reference, `assets/ref-v3.json`, is phonemized from the Tanzil text with quran-transcript (both credited below).
+
+- **tlog** (`tarteel-ai/tlog`), by Tarteel, licensed **CC-BY-4.0**.
+- `Salama1429/tarteel-ai-everyayah-Quran`, `azizbekphd/ikhlas_recitations`, `obadx/muaalem-annotated-v3`, `obadx/qdat` and `sobolev210/quran-recitation-errors`, licensed **MIT**.
+- `fawazahmed0/quran-audio`, licensed **CC0-1.0**.
+- `rabah2026/Quran-Ayah-Corpus` and `zaibihassan/Quranic-Recitation-Data`, licensed **Apache-2.0**.
+- Consented contributor recordings from tilawa.dev (`help/v1`, `field-dev-v2`), not redistributed.
+
+### The 1.0 models (`models: "v1"` in 2.x)
+
+
+Tilawa v2 Full (unmodified weights), https://github.com/yazinsai/tilawa
+CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+The web reader uses the Tilawa streaming filterbank and resampler, adapted to JavaScript from the MIT-licensed SDK, and matches model output against the displayed Athkar entries. Microsoft ONNX Runtime Web 1.30.0 runs inference locally. Runtime notices are in vendor/.
+The pronunciation lookup is a subset derived from ref-v3, Tanzil (https://tanzil.net) and quran-transcript (MIT).
+The original Athkar text, audio, typography and app icon are from the supplied Athkar 10.2.3 application by Fares.
+Ahmed Al-Nufais alternate recordings are from the official Athkar audio pack at https://cdn.athkarapp.com/athkar-audio/v1/alnufais/.

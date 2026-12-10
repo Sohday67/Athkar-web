@@ -1,6 +1,6 @@
 // Bump the version when publishing a new reader. Segregate Pages projects on a shared origin.
 const prefix = "athkar-web:" + self.registration.scope;
-const cacheName = prefix + ":1";
+const cacheName = prefix + ":2";
 const url = (path) => new URL(path, self.registration.scope).href;
 self.addEventListener("install", (event) => {
   event.waitUntil(
